@@ -20,7 +20,7 @@ best-score saving, WebAudio bleeps, zero network at runtime.
 
 ## The post
 
-The video will be posted natively on X from [@0xXlowart](https://x.com/0xXlowart),
+The video was posted natively on X from [@0xXlowart](https://x.com/0xXlowart),
 with make.fun, `@makefunai` and the play code `makefun-radio-tugboat-gust` in
 its text. `POST.json` at the root of this repository holds the post's address;
 `main.ts` (Node 22, standard library only) copies it to the output directory,
